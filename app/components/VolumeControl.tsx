@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react'
 
 interface VolumeControlProps {
-  audioRef: React.RefObject<HTMLAudioElement>
+  audioRef: React.RefObject<HTMLAudioElement | null>
   isPlaying: boolean
 }
 
